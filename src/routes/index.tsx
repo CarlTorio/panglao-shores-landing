@@ -97,6 +97,8 @@ function Landing() {
           alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
           width={1536}
           height={1024}
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
         {/* Soft Teak overlay — bottom-left/center only, keeps sky & right side vivid */}
