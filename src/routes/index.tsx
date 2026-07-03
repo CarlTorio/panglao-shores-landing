@@ -18,6 +18,7 @@ import {
   Squirrel,
 } from "lucide-react";
 import heroPanglao from "@/assets/hero-panglao.jpg";
+import heroHeart from "@/assets/hero-heart-landmark.jpg.asset.json";
 import entrance from "@/assets/entrance.jpg";
 import momentGroup from "@/assets/moment-group.jpg";
 import momentHeartDay from "@/assets/moment-heart-day.jpg";
@@ -42,8 +43,8 @@ export const Route = createFileRoute("/")({
   component: Landing,
   head: () => ({
     meta: [
-      { property: "og:image", content: heroPanglao },
-      { name: "twitter:image", content: heroPanglao },
+      { property: "og:image", content: heroHeart.url },
+      { name: "twitter:image", content: heroHeart.url },
     ],
   }),
 });
@@ -107,36 +108,40 @@ function Landing() {
       {/* ============ 1. HERO ============ */}
       <section className="relative h-[100svh] min-h-[680px] w-full overflow-hidden">
         <img
-          src={heroPanglao}
-          alt="Panglao beach with traditional boats on turquoise water"
-          width={1920}
-          height={1200}
-          className="absolute inset-0 h-full w-full object-cover"
+          src={heroHeart.url}
+          alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
+          width={1536}
+          height={1024}
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
+        {/* Bottom-up Teak Brown fade for text legibility; keeps sky/ocean vivid */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(180deg, rgba(93,139,137,0.55) 0%, rgba(93,139,137,0.15) 35%, rgba(74,52,39,0.15) 60%, rgba(74,52,39,0.8) 100%)",
+              "linear-gradient(180deg, rgba(74,52,39,0) 0%, rgba(74,52,39,0) 45%, rgba(74,52,39,0.15) 65%, rgba(74,52,39,0.65) 100%)",
           }}
         />
 
-        <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-end px-6 pb-16 md:px-12 md:pb-24">
+        <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-end px-6 pb-20 md:px-12 md:pb-28">
           <Reveal delay={100}>
-            <div className="eyebrow text-cream">Onboard Panglao Beach Resort</div>
+            <div
+              className="eyebrow text-white"
+              style={{ textShadow: "0 2px 12px rgba(74,52,39,0.55)" }}
+            >
+              Onboard Panglao Beach Resort
+            </div>
           </Reveal>
           <Reveal delay={220}>
-            <h1 className="mt-6 max-w-4xl text-[44px] leading-[1.02] text-cream md:text-[68px] lg:text-[84px]">
+            <h1
+              className="mt-6 max-w-3xl text-[42px] leading-[1.02] text-white md:text-[56px] lg:text-[64px]"
+              style={{ textShadow: "0 4px 24px rgba(74,52,39,0.55), 0 2px 6px rgba(0,0,0,0.35)" }}
+            >
               Your Beach Escape<br />Starts Here.
             </h1>
           </Reveal>
-          <Reveal delay={340}>
-            <p className="mt-6 max-w-xl text-base text-cream/90 md:text-lg">
-              Affordable, hassle-free, and steps from the shore in Panglao, Bohol.
-            </p>
-          </Reveal>
           <Reveal delay={460}>
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-10">
               <a
                 href={FB_URL}
                 target="_blank"
@@ -146,18 +151,15 @@ function Landing() {
                 Book via Facebook
                 <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
               </a>
-              <a
-                href="#packages"
-                className="inline-flex items-center gap-3 rounded-xl border-2 border-cream/70 px-8 py-4 text-sm font-bold uppercase tracking-[0.15em] text-cream transition hover:bg-cream/10"
-              >
-                View Packages
-              </a>
             </div>
           </Reveal>
         </div>
 
-        <div className="absolute bottom-6 left-1/2 z-10 -translate-x-1/2 scroll-bob text-cream/85">
-          <div className="flex flex-col items-center gap-2">
+        <div className="absolute bottom-6 left-1/2 z-10 -translate-x-1/2 scroll-bob text-white">
+          <div
+            className="flex flex-col items-center gap-2"
+            style={{ textShadow: "0 2px 8px rgba(74,52,39,0.6)" }}
+          >
             <span className="eyebrow">Scroll</span>
             <ChevronDown className="h-4 w-4" />
           </div>
