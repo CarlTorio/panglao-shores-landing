@@ -29,13 +29,6 @@ import room from "@/assets/room.jpg";
 import foodSeafood from "@/assets/food-seafood.jpg";
 import foodBohol from "@/assets/food-bohol.jpg";
 import starfish from "@/assets/starfish.jpg";
-import underwaterTurtle from "@/assets/underwater-turtle.jpg";
-import tourChocolateHills from "@/assets/tour-chocolate-hills.jpg";
-import tourTarsier from "@/assets/tour-tarsier.jpg";
-import tourLoboc from "@/assets/tour-loboc.jpg";
-import tourBilar from "@/assets/tour-bilar.jpg";
-import tourBaclayon from "@/assets/tour-baclayon.jpg";
-import tourBloodCompact from "@/assets/tour-blood-compact.jpg";
 
 const FB_URL = "https://facebook.com/OnboardPanglaoBeachResort";
 
