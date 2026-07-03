@@ -24,11 +24,12 @@
   --color-border: var(--border);
   --color-ring: var(--ring);
 
-  /* Brand palette */
   --color-ocean: var(--ocean);
   --color-coastal: var(--coastal);
   --color-rocky: var(--rocky);
   --color-cream: var(--cream);
+  --color-cream-soft: var(--cream-soft);
+  --color-sand: var(--sand);
   --color-terracotta: var(--terracotta);
   --color-teak: var(--teak);
 
@@ -37,12 +38,14 @@
 }
 
 :root {
-  --radius: 0.5rem;
+  --radius: 0.875rem;
 
   --ocean: #5D8B89;
   --coastal: #7CA0B0;
   --rocky: #A6A69E;
   --cream: #E4D9BC;
+  --cream-soft: #EFE7CE;
+  --sand: #D6C9A5;
   --terracotta: #B0632E;
   --teak: #4A3427;
 
@@ -61,26 +64,22 @@
   --border: rgba(74, 52, 39, 0.12);
   --ring: #5D8B89;
 
-  --gradient-hero: linear-gradient(135deg, rgba(93, 139, 137, 0.55), rgba(124, 160, 176, 0.65));
+  --gradient-hero: linear-gradient(180deg, rgba(93,139,137,0.35) 0%, rgba(74,52,39,0.15) 45%, rgba(74,52,39,0.75) 100%);
+  --gradient-ocean: linear-gradient(135deg, #5D8B89 0%, #7CA0B0 100%);
   --shadow-soft: 0 20px 40px -24px rgba(74, 52, 39, 0.35);
-  --shadow-lift: 0 30px 60px -30px rgba(74, 52, 39, 0.45);
-  --transition-smooth: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-lift: 0 40px 80px -30px rgba(74, 52, 39, 0.55);
+  --shadow-glow: 0 20px 60px -18px rgba(176, 99, 46, 0.55);
 }
 
 @layer base {
-  * {
-    border-color: var(--color-border);
-  }
+  * { border-color: var(--color-border); }
 
-  html {
-    scroll-behavior: smooth;
-  }
+  html { scroll-behavior: smooth; }
 
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
-    font-feature-settings: "ss01", "cv11";
     -webkit-font-smoothing: antialiased;
     letter-spacing: 0.005em;
   }
@@ -92,11 +91,43 @@
   }
 }
 
-@utility fade-in-up {
-  animation: fadeInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+/* Reveal animation */
+@utility reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 800ms cubic-bezier(0.22,1,0.36,1), transform 800ms cubic-bezier(0.22,1,0.36,1);
+}
+@utility reveal-in {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(24px); }
-  to   { opacity: 1; transform: translateY(0); }
+/* Scroll indicator */
+@utility scroll-bob {
+  animation: scrollBob 2.2s ease-in-out infinite;
+}
+@keyframes scrollBob {
+  0%, 100% { transform: translateY(0); opacity: 0.85; }
+  50% { transform: translateY(10px); opacity: 1; }
+}
+
+/* Subtle grain / noise texture */
+@utility bg-grain {
+  background-image:
+    radial-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    radial-gradient(rgba(0,0,0,0.05) 1px, transparent 1px);
+  background-size: 3px 3px, 5px 5px;
+  background-position: 0 0, 1px 2px;
+}
+
+/* Faint wave / dune pattern for dark sections */
+@utility bg-dune {
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(228, 217, 188, 0.03) 0px,
+      rgba(228, 217, 188, 0.03) 2px,
+      transparent 2px,
+      transparent 14px
+    );
 }
