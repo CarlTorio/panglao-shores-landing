@@ -40,7 +40,7 @@ import momentYoga from "@/assets/moment-yoga.png.asset.json";
 import momentDining from "@/assets/moment-dining.png.asset.json";
 import momentTurtle from "@/assets/moment-turtle.png.asset.json";
 
-const FB_URL = "https://facebook.com/OnboardPanglaoBeachResort";
+const FB_URL = "https://www.facebook.com/tes.tutogalo";
 
 export const Route = createFileRoute("/")({
   component: Landing,
@@ -150,7 +150,7 @@ function Landing() {
                 <a
                   href={FB_URL}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition duration-300 hover:bg-lagoon"
                 >
                   Book via Facebook
@@ -246,7 +246,7 @@ function Landing() {
             <a
               href={FB_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="mt-10 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-ocean hover:text-teak"
             >
               Plan Your Stay <ArrowRight className="h-4 w-4" />
@@ -322,7 +322,7 @@ function Landing() {
                 <a
                   href={FB_URL}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="group block h-full overflow-hidden rounded-2xl bg-cream-soft shadow-[var(--shadow-soft)] transition duration-500 hover:-translate-y-2 hover:shadow-[var(--shadow-lift)]"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden">
@@ -423,7 +423,7 @@ function Landing() {
               <a
                 href={FB_URL}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-white shadow-[var(--shadow-soft)] transition duration-300 hover:-translate-y-0.5 hover:bg-lagoon hover:shadow-[var(--shadow-lift)]"
               >
                 <Facebook className="h-4 w-4" /> Book via Facebook
@@ -552,7 +552,7 @@ function Landing() {
             <a
               href={FB_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 rounded-xl bg-terracotta px-10 py-5 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition duration-300 hover:bg-lagoon"
             >
               <Facebook className="h-4 w-4" />
@@ -594,7 +594,7 @@ function Landing() {
             <a
               href={FB_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="mt-4 inline-flex items-center gap-2 text-sm font-bold hover:text-ocean"
             >
               <Facebook className="h-4 w-4" />
