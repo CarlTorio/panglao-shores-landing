@@ -19,21 +19,16 @@ import {
   Star,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import heroPanglao from "@/assets/hero-panglao.jpg";
 import heroHeart from "@/assets/hero-heart-landmark.jpg.asset.json";
 import entrance from "@/assets/entrance.jpg";
-import momentGroup from "@/assets/moment-group.jpg";
 import storyGroup from "@/assets/story-group.png.asset.json";
-import momentHeartDay from "@/assets/moment-heart-day.jpg";
 import momentHeartNight from "@/assets/moment-heart-night.jpg";
 
 import dining from "@/assets/dining.jpg";
 import room from "@/assets/room.jpg";
 import foodSeafood from "@/assets/food-seafood.jpg";
 import tourChocolateHills from "@/assets/tour-chocolate-hills.jpg";
-import starfish from "@/assets/starfish.jpg";
 import momentGroupEntrance from "@/assets/moment-group-entrance.png.asset.json";
-import momentBeachPalms from "@/assets/moment-beach-palms.png.asset.json";
 import momentWater from "@/assets/moment-water.png.asset.json";
 import momentBeachWide from "@/assets/moment-beach-wide.png.asset.json";
 import momentYoga from "@/assets/moment-yoga.png.asset.json";
@@ -45,6 +40,9 @@ const FB_URL = "https://www.facebook.com/tes.tutogalo";
 export const Route = createFileRoute("/")({
   component: Landing,
   head: () => ({
+    links: [
+      { rel: "preload", as: "image", href: heroHeart.url, fetchpriority: "high" },
+    ],
     meta: [
       { property: "og:image", content: heroHeart.url },
       { name: "twitter:image", content: heroHeart.url },
@@ -99,6 +97,8 @@ function Landing() {
           alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
           width={1536}
           height={1024}
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
         {/* Soft Teak overlay — bottom-left/center only, keeps sky & right side vivid */}
@@ -217,7 +217,7 @@ function Landing() {
                 alt="Wooden tiki gate entrance to Onboard Panglao"
                 width={1200}
                 height={1400}
-                loading="lazy"
+                loading="lazy" decoding="async"
                 className="h-[480px] w-full object-cover md:h-[620px]"
               />
             </div>
@@ -277,7 +277,7 @@ function Landing() {
                 alt="Guests and friends gathered at Onboard Panglao"
                 width={1200}
                 height={900}
-                loading="lazy"
+                loading="lazy" decoding="async"
                 className="h-[420px] w-full object-cover object-center md:h-[560px]"
               />
             </div>
@@ -329,7 +329,7 @@ function Landing() {
                     <img
                       src={p.img}
                       alt={p.title}
-                      loading="lazy"
+                      loading="lazy" decoding="async"
                       className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-teak/70 via-teak/10 to-transparent" />
@@ -525,7 +525,7 @@ function Landing() {
           src={momentHeartNight}
           alt=""
           aria-hidden
-          loading="lazy"
+          loading="lazy" decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-teak/75" />
@@ -620,7 +620,7 @@ function MomentCard({ img, caption }: { img: string; caption: string }) {
       <img
         src={img}
         alt={caption}
-        loading="lazy"
+        loading="lazy" decoding="async"
         className="aspect-square h-full w-full object-cover"
       />
     </figure>
