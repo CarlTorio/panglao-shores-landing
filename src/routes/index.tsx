@@ -84,92 +84,89 @@ function Landing() {
     <main id="top" className="min-h-screen bg-cream text-teak">
       <Navbar />
 
-      {/* ============ 1. HERO — SPLIT ============ */}
-      <section
-        className="relative w-full overflow-hidden"
-        style={{
-          minHeight: "100vh",
-          background:
-            "linear-gradient(135deg, #4A3427 0%, #3f4a48 50%, #5D8B89 100%)",
-        }}
-      >
-        <div className="grid min-h-screen grid-cols-1 lg:grid-cols-[1.05fr_1fr]">
-          {/* LEFT — text on gradient */}
-          <div className="relative flex items-center px-6 pt-28 pb-16 md:px-14 md:pt-32 md:pb-20 lg:pt-36 lg:pb-24">
-            <div className="max-w-xl">
-              <Reveal delay={60}>
-                <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3.5 py-1.5 backdrop-blur-md">
-                  <Star className="h-3.5 w-3.5 text-white" fill="currentColor" strokeWidth={0} />
-                  <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-white">
-                    Loved by Guests Since Day One
-                  </span>
-                </div>
-              </Reveal>
-              <Reveal delay={140}>
-                <div className="eyebrow mt-6 text-white/85">
-                  Onboard Panglao Beach Resort
-                </div>
-              </Reveal>
-              <Reveal delay={220}>
-                <h1 className="mt-5 text-[32px] leading-[1.03] text-white sm:text-[36px] md:text-[48px] lg:text-[56px]">
-                  Your Beach Escape<br />Starts Here.
-                </h1>
-              </Reveal>
-              <Reveal delay={300}>
-                <p className="mt-6 max-w-md text-base text-white/80 md:text-lg">
-                  Beachfront stays, island tours, and everything in between.
-                </p>
-              </Reveal>
-              <Reveal delay={380}>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
-                  <a
-                    href={FB_URL}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
-                  >
-                    Book via Facebook
-                    <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
-                  </a>
-                  <a
-                    href="#packages"
-                    className="inline-flex items-center justify-center gap-3 rounded-xl border-2 border-white bg-transparent px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white transition hover:bg-white/15"
-                  >
-                    View Packages
-                  </a>
-                </div>
-              </Reveal>
-            </div>
+      {/* ============ 1. HERO — FULL-BLEED ============ */}
+      <section className="relative w-full overflow-hidden" style={{ minHeight: "100vh" }}>
+        <img
+          src={heroHeart.url}
+          alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
+          width={1536}
+          height={1024}
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
+        {/* Soft Teak overlay — bottom-left/center only, keeps sky & right side vivid */}
+        <div
+          aria-hidden
+          className="absolute inset-0"
+          style={{
+            background:
+              "radial-gradient(ellipse 80% 70% at 15% 90%, rgba(74,52,39,0.55) 0%, rgba(74,52,39,0.35) 40%, rgba(74,52,39,0) 75%)",
+          }}
+        />
 
-            {/* Scroll indicator — centered at bottom of LEFT panel */}
-            <div className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 scroll-bob text-white/85 lg:block">
-              <div className="flex flex-col items-center gap-2">
-                <span className="eyebrow">Scroll</span>
-                <ChevronDown className="h-4 w-4" />
+        <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col justify-end px-6 pt-28 pb-24 md:px-12 md:pt-32 md:pb-28">
+          <div className="max-w-xl">
+            <Reveal delay={60}>
+              <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3.5 py-1.5 backdrop-blur-md">
+                <Star className="h-3.5 w-3.5 text-white" fill="currentColor" strokeWidth={0} />
+                <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-white">
+                  Loved by Guests Since Day One
+                </span>
               </div>
-            </div>
+            </Reveal>
+            <Reveal delay={140}>
+              <div
+                className="eyebrow mt-6 text-white/90"
+                style={{ textShadow: "0 2px 12px rgba(74,52,39,0.55)" }}
+              >
+                Onboard Panglao Beach Resort
+              </div>
+            </Reveal>
+            <Reveal delay={220}>
+              <h1
+                className="mt-5 text-[32px] leading-[1.03] text-white sm:text-[36px] md:text-[52px] lg:text-[64px]"
+                style={{ textShadow: "0 4px 24px rgba(74,52,39,0.55), 0 2px 6px rgba(0,0,0,0.35)" }}
+              >
+                Your Beach Escape<br />Starts Here.
+              </h1>
+            </Reveal>
+            <Reveal delay={300}>
+              <p
+                className="mt-6 max-w-md text-base text-white/90 md:text-lg"
+                style={{ textShadow: "0 2px 10px rgba(74,52,39,0.55)" }}
+              >
+                Beachfront stays, island tours, and everything in between.
+              </p>
+            </Reveal>
+            <Reveal delay={380}>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+                <a
+                  href={FB_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
+                >
+                  Book via Facebook
+                  <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+                </a>
+                <a
+                  href="#packages"
+                  className="inline-flex items-center justify-center gap-3 rounded-xl border-2 border-white bg-transparent px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white transition hover:bg-white/15"
+                >
+                  View Packages
+                </a>
+              </div>
+            </Reveal>
           </div>
+        </div>
 
-          {/* RIGHT — framed photograph over the same gradient */}
-          <div className="relative flex items-center justify-center px-4 pt-4 pb-8 md:px-6 md:pt-6 md:pb-10 lg:pt-24 lg:pr-6 lg:pb-24 lg:pl-0">
-            {/* Feathered blend from left gradient into image area */}
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-y-0 -left-24 hidden w-48 lg:block"
-              style={{
-                background:
-                  "linear-gradient(90deg, rgba(74,52,39,0.55) 0%, rgba(74,52,39,0) 100%)",
-              }}
-            />
-            <div className="relative w-full overflow-hidden rounded-[20px] shadow-[0_40px_90px_-30px_rgba(0,0,0,0.6)] ring-1 ring-white/10">
-              <img
-                src={heroHeart.url}
-                alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
-                width={1536}
-                height={1024}
-                className="h-[58svh] w-full object-cover object-center md:h-[68svh] lg:h-[calc(100vh-8rem)]"
-              />
-            </div>
+        {/* Scroll indicator — centered at very bottom of hero */}
+        <div className="absolute bottom-6 left-1/2 z-10 -translate-x-1/2 scroll-bob text-white">
+          <div
+            className="flex flex-col items-center gap-2"
+            style={{ textShadow: "0 2px 8px rgba(74,52,39,0.6)" }}
+          >
+            <span className="eyebrow">Scroll</span>
+            <ChevronDown className="h-4 w-4" />
           </div>
         </div>
       </section>
