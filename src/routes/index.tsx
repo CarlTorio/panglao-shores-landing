@@ -29,7 +29,7 @@ import momentHeartNight from "@/assets/moment-heart-night.jpg";
 import dining from "@/assets/dining.jpg";
 import room from "@/assets/room.jpg";
 import foodSeafood from "@/assets/food-seafood.jpg";
-import foodBohol from "@/assets/food-bohol.jpg";
+import tourChocolateHills from "@/assets/tour-chocolate-hills.jpg";
 import starfish from "@/assets/starfish.jpg";
 import momentGroupEntrance from "@/assets/moment-group-entrance.png.asset.json";
 import momentBeachPalms from "@/assets/moment-beach-palms.png.asset.json";
@@ -307,7 +307,7 @@ function Landing() {
                 text: "Rooms, breakfast, and beachfront dining credits — the essentials, sorted.",
               },
               {
-                img: foodBohol,
+                img: tourChocolateHills,
                 title: "Bohol Countryside Tour",
                 text: "Chocolate Hills, Loboc, Tarsier sanctuary and heritage stops with a private guide.",
               },
