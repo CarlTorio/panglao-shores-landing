@@ -35,6 +35,9 @@ import momentGroupEntrance from "@/assets/moment-group-entrance.png.asset.json";
 import momentBeachPalms from "@/assets/moment-beach-palms.png.asset.json";
 import momentWater from "@/assets/moment-water.png.asset.json";
 import momentBeachWide from "@/assets/moment-beach-wide.png.asset.json";
+import momentYoga from "@/assets/moment-yoga.png.asset.json";
+import momentDining from "@/assets/moment-dining.png.asset.json";
+import momentTurtle from "@/assets/moment-turtle.png.asset.json";
 
 const FB_URL = "https://facebook.com/OnboardPanglaoBeachResort";
 
@@ -470,11 +473,11 @@ function Landing() {
           </Reveal>
 
           <div className="mt-16 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
-            <MomentCard img={momentHeartDay} caption="GUGMA heart landmark by day" />
-            <MomentCard img={momentHeartNight} caption="GUGMA heart at night" />
+            <MomentCard img={momentYoga.url} caption="Yoga by the sea" />
+            <MomentCard img={momentDining.url} caption="Shared meals by the shore" />
             <MomentCard img={momentGroupEntrance.url} caption="Guests at the resort" />
             <MomentCard img={momentBeachWide.url} caption="Beachfront view" />
-            <MomentCard img={room} caption="Comfortable rooms" />
+            <MomentCard img={momentTurtle.url} caption="Underwater encounters" />
             <MomentCard img={momentWater.url} caption="Turquoise waters" />
           </div>
         </div>
