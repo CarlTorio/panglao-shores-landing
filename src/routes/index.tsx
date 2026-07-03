@@ -35,6 +35,9 @@ import momentGroupEntrance from "@/assets/moment-group-entrance.png.asset.json";
 import momentBeachPalms from "@/assets/moment-beach-palms.png.asset.json";
 import momentWater from "@/assets/moment-water.png.asset.json";
 import momentBeachWide from "@/assets/moment-beach-wide.png.asset.json";
+import momentYoga from "@/assets/moment-yoga.png.asset.json";
+import momentDining from "@/assets/moment-dining.png.asset.json";
+import momentTurtle from "@/assets/moment-turtle.png.asset.json";
 
 const FB_URL = "https://facebook.com/OnboardPanglaoBeachResort";
 
