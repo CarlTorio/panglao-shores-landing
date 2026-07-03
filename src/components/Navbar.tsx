@@ -58,7 +58,7 @@ export function Navbar() {
           onClick={() => setOpen((v) => !v)}
           className={`md:hidden ${scrolled ? "text-teak" : "text-white"}`}
         >
-          {open ? <Menu className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>
 
