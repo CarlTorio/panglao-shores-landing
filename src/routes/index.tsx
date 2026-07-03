@@ -457,7 +457,7 @@ function Landing() {
       </section>
 
       {/* ============ 7. TOUR HIGHLIGHTS ============ */}
-      <section className="bg-cream px-6 py-28 md:py-40">
+      <section className="bg-coastal-soft px-6 py-28 md:py-40">
         <div className="mx-auto max-w-7xl">
           <Reveal>
             <div className="max-w-2xl">
