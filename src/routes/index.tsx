@@ -16,7 +16,9 @@ import {
   Church,
   Handshake,
   Squirrel,
+  Star,
 } from "lucide-react";
+import { Navbar } from "@/components/Navbar";
 import heroPanglao from "@/assets/hero-panglao.jpg";
 import heroHeart from "@/assets/hero-heart-landmark.jpg.asset.json";
 import entrance from "@/assets/entrance.jpg";
