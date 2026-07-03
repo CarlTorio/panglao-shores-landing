@@ -376,11 +376,11 @@ function Landing() {
 
           <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { name: "Chocolate Hills", img: tourChocolateHills, accent: "var(--terracotta)", icon: Mountain },
+              { name: "Chocolate Hills", img: tourChocolateHills, accent: "var(--coastal)", icon: Mountain },
               { name: "Philippine Tarsier Sanctuary", img: tourTarsier, accent: "var(--ocean)", icon: Squirrel },
-              { name: "Loboc River Cruise", img: tourLoboc, accent: "var(--terracotta)", icon: Ship },
+              { name: "Loboc River Cruise", img: tourLoboc, accent: "var(--coastal)", icon: Ship },
               { name: "Bilar Man-Made Forest", img: tourBilar, accent: "var(--ocean)", icon: Trees },
-              { name: "Baclayon Church", img: tourBaclayon, accent: "var(--terracotta)", icon: Church },
+              { name: "Baclayon Church", img: tourBaclayon, accent: "var(--coastal)", icon: Church },
               { name: "Blood Compact Shrine", img: tourBloodCompact, accent: "var(--ocean)", icon: Handshake },
             ].map((t, i) => (
               <Reveal key={t.name} delay={i * 80}>
@@ -421,7 +421,7 @@ function Landing() {
                 Dolphin Watching · Balicasag Island · Virgin Island — the perfect spot to walk in shallow waters and take stunning photos.
               </p>
 
-              <div className="mt-10 rounded-2xl border-l-4 border-terracotta bg-rocky/30 p-6 md:p-7">
+              <div className="mt-10 rounded-2xl border-l-4 border-ocean bg-rocky/25 p-6 md:p-7">
                 <div className="eyebrow text-teak">💡 Traveler Tip</div>
                 <p className="mt-3 text-sm font-semibold leading-relaxed text-teak md:text-base">
                   Book a private boat or car if you need to be back by a specific time. Shared boats travel as one group — everyone waits for the slowest passengers.
