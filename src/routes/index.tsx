@@ -207,7 +207,7 @@ function Landing() {
       </section>
 
       {/* ============ 3. THE RESORT LIFE (image L, text R) ============ */}
-      <section id="resort-life" className="relative bg-cream px-6 pb-32 md:pb-48">
+      <section id="resort-life" className="relative bg-coastal-soft px-6 py-28 md:py-40">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-20">
           <Reveal className="lg:col-span-6">
             <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-lift)]">
