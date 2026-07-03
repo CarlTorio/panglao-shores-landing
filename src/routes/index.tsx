@@ -114,7 +114,7 @@ function Landing() {
           <div className="max-w-xl">
             <Reveal delay={60}>
               <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3.5 py-1.5 backdrop-blur-md">
-                <Star className="h-3.5 w-3.5 text-white" fill="currentColor" strokeWidth={0} />
+                <Star className="h-3.5 w-3.5 text-lagoon" fill="currentColor" strokeWidth={0} />
                 <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-white">
                   Loved by Guests Since Day One
                 </span>
@@ -150,7 +150,7 @@ function Landing() {
                   href={FB_URL}
                   target="_blank"
                   rel="noreferrer"
-                  className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
+                  className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition duration-300 hover:bg-lagoon"
                 >
                   Book via Facebook
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
@@ -207,7 +207,7 @@ function Landing() {
       </section>
 
       {/* ============ 3. THE RESORT LIFE (image L, text R) ============ */}
-      <section id="resort-life" className="relative bg-cream px-6 pb-32 md:pb-48">
+      <section id="resort-life" className="relative bg-coastal-soft px-6 py-28 md:py-40">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-20">
           <Reveal className="lg:col-span-6">
             <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-lift)]">
@@ -423,7 +423,7 @@ function Landing() {
                 href={FB_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-white shadow-[var(--shadow-soft)] transition hover:-translate-y-0.5 hover:shadow-[var(--shadow-lift)]"
+                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-white shadow-[var(--shadow-soft)] transition duration-300 hover:-translate-y-0.5 hover:bg-lagoon hover:shadow-[var(--shadow-lift)]"
               >
                 <Facebook className="h-4 w-4" /> Book via Facebook
               </a>
@@ -457,7 +457,7 @@ function Landing() {
       </section>
 
       {/* ============ 7. TOUR HIGHLIGHTS ============ */}
-      <section className="bg-cream px-6 py-28 md:py-40">
+      <section className="bg-coastal-soft px-6 py-28 md:py-40">
         <div className="mx-auto max-w-7xl">
           <Reveal>
             <div className="max-w-2xl">
@@ -552,7 +552,7 @@ function Landing() {
               href={FB_URL}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex items-center gap-3 rounded-xl bg-terracotta px-10 py-5 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
+              className="group inline-flex items-center gap-3 rounded-xl bg-terracotta px-10 py-5 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition duration-300 hover:bg-lagoon"
             >
               <Facebook className="h-4 w-4" />
               Message us on Facebook
