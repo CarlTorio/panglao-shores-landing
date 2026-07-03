@@ -150,7 +150,7 @@ function Landing() {
                   href={FB_URL}
                   target="_blank"
                   rel="noreferrer"
-                  className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
+                  className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-7 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition duration-300 hover:bg-lagoon"
                 >
                   Book via Facebook
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
@@ -423,7 +423,7 @@ function Landing() {
                 href={FB_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-white shadow-[var(--shadow-soft)] transition hover:-translate-y-0.5 hover:shadow-[var(--shadow-lift)]"
+                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-white shadow-[var(--shadow-soft)] transition duration-300 hover:-translate-y-0.5 hover:bg-lagoon hover:shadow-[var(--shadow-lift)]"
               >
                 <Facebook className="h-4 w-4" /> Book via Facebook
               </a>
@@ -552,7 +552,7 @@ function Landing() {
               href={FB_URL}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex items-center gap-3 rounded-xl bg-terracotta px-10 py-5 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
+              className="group inline-flex items-center gap-3 rounded-xl bg-terracotta px-10 py-5 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition duration-300 hover:bg-lagoon"
             >
               <Facebook className="h-4 w-4" />
               Message us on Facebook
