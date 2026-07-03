@@ -215,7 +215,7 @@ function Landing() {
                 alt="Wooden tiki gate entrance to Onboard Panglao"
                 width={1200}
                 height={1400}
-                loading="lazy"
+                loading="lazy" decoding="async"
                 className="h-[480px] w-full object-cover md:h-[620px]"
               />
             </div>
@@ -275,7 +275,7 @@ function Landing() {
                 alt="Guests and friends gathered at Onboard Panglao"
                 width={1200}
                 height={900}
-                loading="lazy"
+                loading="lazy" decoding="async"
                 className="h-[420px] w-full object-cover object-center md:h-[560px]"
               />
             </div>
@@ -327,7 +327,7 @@ function Landing() {
                     <img
                       src={p.img}
                       alt={p.title}
-                      loading="lazy"
+                      loading="lazy" decoding="async"
                       className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-teak/70 via-teak/10 to-transparent" />
@@ -523,7 +523,7 @@ function Landing() {
           src={momentHeartNight}
           alt=""
           aria-hidden
-          loading="lazy"
+          loading="lazy" decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-teak/75" />
@@ -618,7 +618,7 @@ function MomentCard({ img, caption }: { img: string; caption: string }) {
       <img
         src={img}
         alt={caption}
-        loading="lazy"
+        loading="lazy" decoding="async"
         className="aspect-square h-full w-full object-cover"
       />
     </figure>
