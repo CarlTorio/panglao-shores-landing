@@ -517,27 +517,15 @@ function Landing() {
   );
 }
 
-function MomentCard({
-  img,
-  caption,
-  className = "",
-}: {
-  img: string;
-  caption: string;
-  className?: string;
-}) {
+function MomentCard({ img, caption }: { img: string; caption: string }) {
   return (
-    <figure className={`group relative overflow-hidden rounded-2xl shadow-[var(--shadow-soft)] ${className}`}>
+    <figure className="overflow-hidden rounded-2xl shadow-[var(--shadow-soft)]">
       <img
         src={img}
         alt={caption}
         loading="lazy"
-        className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+        className="aspect-square h-full w-full object-cover"
       />
-      <div className="absolute inset-0 bg-teak/0 transition duration-500 group-hover:bg-teak/60" />
-      <figcaption className="absolute inset-x-0 bottom-0 translate-y-4 p-5 text-sm font-extrabold uppercase tracking-[0.15em] text-cream opacity-0 transition duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-        {caption}
-      </figcaption>
     </figure>
   );
 }
