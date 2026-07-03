@@ -273,12 +273,12 @@ function Landing() {
           <Reveal delay={120} className="order-1 lg:order-2 lg:col-span-6">
             <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-lift)]">
               <img
-                src={momentGroup}
-                alt="Guests at Onboard Panglao entrance"
+                src={storyGroup.url}
+                alt="Guests and friends gathered at Onboard Panglao"
                 width={1200}
                 height={900}
                 loading="lazy"
-                className="h-[420px] w-full object-cover md:h-[560px]"
+                className="h-[420px] w-full object-cover object-center md:h-[560px]"
               />
             </div>
           </Reveal>
