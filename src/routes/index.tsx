@@ -40,6 +40,9 @@ const FB_URL = "https://www.facebook.com/tes.tutogalo";
 export const Route = createFileRoute("/")({
   component: Landing,
   head: () => ({
+    links: [
+      { rel: "preload", as: "image", href: heroHeart.url, fetchpriority: "high" },
+    ],
     meta: [
       { property: "og:image", content: heroHeart.url },
       { name: "twitter:image", content: heroHeart.url },
