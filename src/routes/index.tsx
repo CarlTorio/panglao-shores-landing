@@ -369,6 +369,89 @@ function Landing() {
         </div>
       </section>
 
+      {/* ============ 5b. ROOM RATES ============ */}
+      <section id="rates" className="px-6 py-28 md:py-40" style={{ backgroundColor: "#c9c5b4" }}>
+        <div className="mx-auto max-w-7xl">
+          <Reveal>
+            <div className="max-w-2xl">
+              <div className="eyebrow text-ocean">Room Rates</div>
+              <h2 className="mt-4 text-4xl md:text-6xl">Find Your Perfect Stay.</h2>
+              <p className="mt-6 text-base text-teak/70">
+                Comfortable rooms for every budget — front beach access included.
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="mt-16 grid gap-6 md:grid-cols-3 md:gap-8">
+            {[
+              { name: "Mixed Dormitory", sub: "Front Beach · Aircon", price: "₱885", unit: "per head / night", pax: "Shared bunks", breakfast: false },
+              { name: "Queen Room", sub: "Aircon", price: "₱2,200", unit: "per night", pax: "2 pax", breakfast: true },
+              { name: "King Room", sub: "Aircon", price: "₱2,300", unit: "per night", pax: "2 pax", breakfast: true },
+              { name: "Family Room", sub: "Aircon", price: "₱2,500", unit: "per night", pax: "2 pax", breakfast: true },
+              { name: "Kubo Fan Room", sub: "Fan", price: "₱1,350", unit: "per night", pax: "2 pax", breakfast: false },
+              { name: "Economy Room", sub: "Aircon", price: "₱2,000", unit: "per night", pax: "2 pax", breakfast: true },
+            ].map((r, i) => (
+              <Reveal key={r.name} delay={i * 80}>
+                <div className="group flex h-full flex-col rounded-2xl border-t-4 border-ocean bg-cream p-8 shadow-[var(--shadow-soft)] transition duration-500 hover:-translate-y-2 hover:shadow-[var(--shadow-lift)]">
+                  <h3 className="text-2xl font-extrabold text-teak">{r.name}</h3>
+                  <div className="mt-1 text-xs font-bold uppercase tracking-[0.18em] text-coastal">{r.sub}</div>
+                  <div className="mt-6 flex items-baseline gap-2">
+                    <span className="text-5xl font-extrabold text-terracotta">{r.price}</span>
+                  </div>
+                  <div className="mt-1 text-xs font-semibold uppercase tracking-[0.14em] text-teak/60">{r.unit}</div>
+                  <div className="mt-6 flex items-center justify-between border-t border-rocky/40 pt-5 text-sm">
+                    <span className="font-bold text-teak">{r.pax}</span>
+                    {r.breakfast ? (
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-ocean/10 px-3 py-1 text-xs font-bold text-ocean">
+                        <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round"/></svg>
+                        Free breakfast
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-rocky/30 px-3 py-1 text-xs font-bold text-teak/60">
+                        <span className="h-0.5 w-3 bg-teak/50" />
+                        No breakfast
+                      </span>
+                    )}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal>
+            <div className="mt-16 rounded-2xl bg-cream p-8 md:p-10 shadow-[var(--shadow-soft)]">
+              <div className="eyebrow text-ocean">Extra Person Rates</div>
+              <div className="mt-6 grid gap-6 md:grid-cols-2">
+                <div className="border-l-2 border-ocean pl-5">
+                  <div className="text-sm font-bold uppercase tracking-[0.14em] text-teak">Ages 11 & up</div>
+                  <div className="mt-2 text-lg font-extrabold text-teak">+₱650 <span className="text-sm font-semibold text-teak/60">AC Rooms</span></div>
+                  <div className="text-lg font-extrabold text-teak">+₱450 <span className="text-sm font-semibold text-teak/60">Fan Room</span></div>
+                </div>
+                <div className="border-l-2 border-coastal pl-5">
+                  <div className="text-sm font-bold uppercase tracking-[0.14em] text-teak">Ages 4–10</div>
+                  <div className="mt-2 text-lg font-extrabold text-teak">+₱500 <span className="text-sm font-semibold text-teak/60">AC Rooms</span></div>
+                  <div className="text-lg font-extrabold text-teak">+₱350 <span className="text-sm font-semibold text-teak/60">Fan Room</span></div>
+                </div>
+              </div>
+              <p className="mt-6 text-sm italic text-teak/60">Breakfast not included for additional persons.</p>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="mt-12 flex justify-center">
+              <a
+                href={FB_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-terracotta px-8 py-4 text-sm font-extrabold uppercase tracking-[0.18em] text-white shadow-[var(--shadow-soft)] transition hover:-translate-y-0.5 hover:shadow-[var(--shadow-lift)]"
+              >
+                <Facebook className="h-4 w-4" /> Book via Facebook
+              </a>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* ============ 6. MOMENTS GALLERY ============ */}
       <section className="px-6 py-28 md:py-40" style={{ backgroundColor: "#c9c5b4" }}>
         <div className="mx-auto max-w-7xl">
