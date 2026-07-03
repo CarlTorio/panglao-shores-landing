@@ -16,7 +16,9 @@ import {
   Church,
   Handshake,
   Squirrel,
+  Star,
 } from "lucide-react";
+import { Navbar } from "@/components/Navbar";
 import heroPanglao from "@/assets/hero-panglao.jpg";
 import heroHeart from "@/assets/hero-heart-landmark.jpg.asset.json";
 import entrance from "@/assets/entrance.jpg";
@@ -79,34 +81,20 @@ function Reveal({
 
 function Landing() {
   return (
-    <main className="min-h-screen bg-cream text-teak">
-      {/* NAV */}
-      <header className="absolute top-0 left-0 right-0 z-30">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 md:px-12 md:py-8">
-          <div className="text-cream">
-            <div className="eyebrow opacity-90">Panglao · Bohol</div>
-            <div className="mt-1 text-lg font-extrabold tracking-tight">ONBOARD</div>
-          </div>
-          <a
-            href={FB_URL}
-            target="_blank"
-            rel="noreferrer"
-            className="hidden eyebrow text-cream/90 transition hover:text-cream md:inline-flex"
-          >
-            Book via Facebook →
-          </a>
-        </div>
-      </header>
+    <main id="top" className="min-h-screen bg-cream text-teak">
+      <Navbar />
 
       {/* ============ 1. HERO ============ */}
       <section className="relative h-[100svh] min-h-[680px] w-full overflow-hidden">
-        <img
-          src={heroHeart.url}
-          alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
-          width={1536}
-          height={1024}
-          className="absolute inset-0 h-full w-full object-cover object-center"
-        />
+        <div className="absolute inset-0 ken-burns">
+          <img
+            src={heroHeart.url}
+            alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
+            width={1536}
+            height={1024}
+            className="h-full w-full object-cover object-center"
+          />
+        </div>
         {/* Bottom-up Teak Brown fade for text legibility; keeps sky/ocean vivid */}
         <div
           className="absolute inset-0"
@@ -115,11 +103,30 @@ function Landing() {
               "linear-gradient(180deg, rgba(74,52,39,0) 0%, rgba(74,52,39,0) 45%, rgba(74,52,39,0.15) 65%, rgba(74,52,39,0.65) 100%)",
           }}
         />
+        {/* Feathered radial behind text zone for mobile contrast */}
+        <div
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[62%]"
+          style={{
+            background:
+              "radial-gradient(ellipse at 30% 85%, rgba(74,52,39,0.32) 0%, rgba(74,52,39,0.18) 35%, rgba(74,52,39,0) 70%)",
+          }}
+        />
 
         <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-end px-6 pb-20 md:px-12 md:pb-28">
-          <Reveal delay={100}>
+          <Reveal delay={60}>
             <div
-              className="eyebrow text-white"
+              className="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3.5 py-1.5 backdrop-blur-md"
+              style={{ boxShadow: "0 4px 20px -8px rgba(0,0,0,0.25)" }}
+            >
+              <Star className="h-3.5 w-3.5 text-white" fill="currentColor" strokeWidth={0} />
+              <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-white">
+                Loved by Guests Since Day One
+              </span>
+            </div>
+          </Reveal>
+          <Reveal delay={140}>
+            <div
+              className="eyebrow mt-5 text-white"
               style={{ textShadow: "0 2px 12px rgba(74,52,39,0.55)" }}
             >
               Onboard Panglao Beach Resort
@@ -127,22 +134,28 @@ function Landing() {
           </Reveal>
           <Reveal delay={220}>
             <h1
-              className="mt-6 max-w-3xl text-[42px] leading-[1.02] text-white md:text-[56px] lg:text-[64px]"
+              className="mt-5 max-w-3xl text-[42px] leading-[1.02] text-white md:text-[56px] lg:text-[64px]"
               style={{ textShadow: "0 4px 24px rgba(74,52,39,0.55), 0 2px 6px rgba(0,0,0,0.35)" }}
             >
               Your Beach Escape<br />Starts Here.
             </h1>
           </Reveal>
-          <Reveal delay={460}>
-            <div className="mt-10">
+          <Reveal delay={360}>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
               <a
                 href={FB_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="group inline-flex items-center gap-3 rounded-xl bg-terracotta px-8 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
+                className="group inline-flex items-center justify-center gap-3 rounded-xl bg-terracotta px-8 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-[var(--shadow-glow)] transition hover:brightness-110"
               >
                 Book via Facebook
                 <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+              </a>
+              <a
+                href="#packages"
+                className="inline-flex items-center justify-center gap-3 rounded-xl border-2 border-white bg-transparent px-8 py-4 text-sm font-bold uppercase tracking-[0.15em] text-white transition hover:bg-white/15"
+              >
+                View Packages
               </a>
             </div>
           </Reveal>
