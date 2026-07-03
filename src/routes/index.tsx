@@ -178,33 +178,6 @@ function Landing() {
         </div>
       </section>
 
-      {/* ============ FILMSTRIP ============ */}
-      <section className="bg-cream px-6 pt-10 pb-6 md:pt-14 md:pb-10">
-        <div className="mx-auto max-w-7xl">
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-12 md:gap-5">
-            {[
-              { img: starfish, label: "Beachfront", span: "md:col-span-4" },
-              { img: room, label: "Rooms", span: "md:col-span-3" },
-              { img: dining, label: "Dining", span: "md:col-span-2" },
-              { img: momentHeartDay, label: "Island Tours", span: "md:col-span-3" },
-            ].map((c) => (
-              <figure key={c.label} className={c.span}>
-                <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-soft)]">
-                  <img
-                    src={c.img}
-                    alt={c.label}
-                    loading="lazy"
-                    className="h-40 w-full object-cover transition duration-700 hover:scale-105 md:h-48"
-                  />
-                </div>
-                <figcaption className="mt-3 text-[10.5px] font-bold uppercase tracking-[0.18em] text-teak/70">
-                  {c.label}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* ============ 2. ABOUT ============ */}
       <section className="bg-cream px-6 py-28 text-center md:py-40">
