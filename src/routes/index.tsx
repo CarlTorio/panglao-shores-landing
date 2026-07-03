@@ -170,7 +170,7 @@ function Landing() {
       <section className="bg-cream px-6 py-28 text-center md:py-40">
         <div className="mx-auto max-w-3xl">
           <Reveal>
-            <div className="eyebrow text-terracotta">About Us</div>
+            <div className="eyebrow text-ocean">About Us</div>
           </Reveal>
           <Reveal delay={100}>
             <h2 className="mt-6 text-4xl md:text-6xl">
@@ -185,7 +185,7 @@ function Landing() {
           <Reveal delay={300}>
             <a
               href="#resort-life"
-              className="mt-10 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-terracotta hover:text-teak"
+              className="mt-10 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-ocean hover:text-teak"
             >
               Discover More <ArrowRight className="h-4 w-4" />
             </a>
@@ -209,7 +209,7 @@ function Landing() {
             </div>
           </Reveal>
           <Reveal delay={120} className="lg:col-span-6">
-            <div className="eyebrow text-terracotta">The Onboard Experience</div>
+            <div className="eyebrow text-ocean">The Onboard Experience</div>
             <h2 className="mt-6 text-4xl md:text-6xl">Your getaway,<br />your way.</h2>
             <p className="mt-8 max-w-lg text-base text-teak/80 md:text-lg">
               Wake up to ocean air, wander out to the front beach in flip-flops, take breakfast at the beachfront restaurant, and let the day unfold. Comfortable rooms, a laid-back bar, and Bohol's countryside tours all sit one message away.
@@ -233,7 +233,7 @@ function Landing() {
               href={FB_URL}
               target="_blank"
               rel="noreferrer"
-              className="mt-10 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-terracotta hover:text-teak"
+              className="mt-10 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-ocean hover:text-teak"
             >
               Plan Your Stay <ArrowRight className="h-4 w-4" />
             </a>
@@ -245,7 +245,7 @@ function Landing() {
       <section className="relative px-6 py-28 md:py-40" style={{ backgroundColor: "#c9c5b4" }}>
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-20">
           <Reveal className="order-2 lg:order-1 lg:col-span-6">
-            <div className="eyebrow text-terracotta">Our Story</div>
+            <div className="eyebrow text-ocean">Our Story</div>
             <h2 className="mt-6 text-4xl md:text-6xl">
               Rooted in Panglao,<br />built for connection.
             </h2>
@@ -277,7 +277,7 @@ function Landing() {
           <Reveal>
             <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
               <div>
-                <div className="eyebrow text-terracotta">Special Packages</div>
+                <div className="eyebrow text-ocean">Special Packages</div>
                 <h2 className="mt-4 text-4xl md:text-6xl">Curated to keep things easy.</h2>
               </div>
               <p className="max-w-sm text-base text-teak/70">
@@ -325,7 +325,7 @@ function Landing() {
                   </div>
                   <div className="p-7">
                     <p className="text-sm text-teak/80">{p.text}</p>
-                    <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-terracotta group-hover:text-teak">
+                    <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-ocean group-hover:text-teak">
                       View Details <ArrowRight className="h-3.5 w-3.5" />
                     </span>
                   </div>
@@ -341,7 +341,7 @@ function Landing() {
         <div className="mx-auto max-w-7xl">
           <Reveal>
             <div className="max-w-2xl">
-              <div className="eyebrow text-terracotta">Moments</div>
+              <div className="eyebrow text-ocean">Moments</div>
               <h2 className="mt-4 text-4xl md:text-6xl">Moments Worth<br />Remembering.</h2>
               <p className="mt-6 text-base text-teak/70">
                 Small, warm scenes from around the resort — the kind guests keep going home with.
@@ -366,7 +366,7 @@ function Landing() {
         <div className="mx-auto max-w-7xl">
           <Reveal>
             <div className="max-w-2xl">
-              <div className="eyebrow text-terracotta">Countryside</div>
+              <div className="eyebrow text-ocean">Countryside</div>
               <h2 className="mt-4 text-4xl md:text-6xl">Explore Bohol's<br />Countryside.</h2>
               <p className="mt-6 text-base text-teak/70">
                 Six stops that make up the classic Bohol day — hills, wildlife, river, and heritage.
@@ -413,7 +413,7 @@ function Landing() {
         <div className="mx-auto max-w-7xl">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-20">
             <Reveal className="lg:col-span-5">
-              <div className="eyebrow text-terracotta">On The Water</div>
+              <div className="eyebrow text-ocean">On The Water</div>
               <h2 className="mt-6 text-4xl md:text-6xl">
                 Private Panglao<br />Island Hopping.
               </h2>
@@ -478,10 +478,10 @@ function Landing() {
           </p>
 
           <div className="mx-auto mt-10 flex max-w-md flex-col gap-3 text-cream">
-            <a href="tel:+639244138004" className="flex items-center justify-center gap-3 text-lg font-bold hover:text-terracotta">
+            <a href="tel:+639244138004" className="flex items-center justify-center gap-3 text-lg font-bold hover:text-ocean">
               <span aria-hidden>📱</span> 0924 413 8004
             </a>
-            <a href="tel:+639959401799" className="flex items-center justify-center gap-3 text-lg font-bold hover:text-terracotta">
+            <a href="tel:+639959401799" className="flex items-center justify-center gap-3 text-lg font-bold hover:text-ocean">
               <span aria-hidden>☎️</span> +63 995 940 1799
             </a>
           </div>
@@ -522,8 +522,8 @@ function Landing() {
           <div>
             <div className="eyebrow text-cream/60">Contact</div>
             <div className="mt-4 space-y-2 text-sm font-bold">
-              <a href="tel:+639244138004" className="block hover:text-terracotta">0924 413 8004</a>
-              <a href="tel:+639959401799" className="block hover:text-terracotta">+63 995 940 1799</a>
+              <a href="tel:+639244138004" className="block hover:text-ocean">0924 413 8004</a>
+              <a href="tel:+639959401799" className="block hover:text-ocean">+63 995 940 1799</a>
             </div>
           </div>
 
@@ -533,7 +533,7 @@ function Landing() {
               href={FB_URL}
               target="_blank"
               rel="noreferrer"
-              className="mt-4 inline-flex items-center gap-2 text-sm font-bold hover:text-terracotta"
+              className="mt-4 inline-flex items-center gap-2 text-sm font-bold hover:text-ocean"
             >
               <Facebook className="h-4 w-4" />
               Facebook
