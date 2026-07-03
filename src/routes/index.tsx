@@ -23,19 +23,12 @@ import entrance from "@/assets/entrance.jpg";
 import momentGroup from "@/assets/moment-group.jpg";
 import momentHeartDay from "@/assets/moment-heart-day.jpg";
 import momentHeartNight from "@/assets/moment-heart-night.jpg";
-import momentWelcome from "@/assets/moment-welcome.jpg";
+
 import dining from "@/assets/dining.jpg";
 import room from "@/assets/room.jpg";
 import foodSeafood from "@/assets/food-seafood.jpg";
 import foodBohol from "@/assets/food-bohol.jpg";
 import starfish from "@/assets/starfish.jpg";
-import underwaterTurtle from "@/assets/underwater-turtle.jpg";
-import tourChocolateHills from "@/assets/tour-chocolate-hills.jpg";
-import tourTarsier from "@/assets/tour-tarsier.jpg";
-import tourLoboc from "@/assets/tour-loboc.jpg";
-import tourBilar from "@/assets/tour-bilar.jpg";
-import tourBaclayon from "@/assets/tour-baclayon.jpg";
-import tourBloodCompact from "@/assets/tour-blood-compact.jpg";
 
 const FB_URL = "https://facebook.com/OnboardPanglaoBeachResort";
 
@@ -349,14 +342,13 @@ function Landing() {
             </div>
           </Reveal>
 
-          <div className="mt-16 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4 auto-rows-[180px] md:auto-rows-[200px]">
-            <MomentCard img={momentHeartDay} caption="The Heart at midday" className="col-span-2 row-span-2" />
-            <MomentCard img={momentWelcome} caption="Welcome, in petals" />
-            <MomentCard img={dining} caption="Sunset dinner service" />
-            <MomentCard img={momentGroup} caption="Friends at the gate" className="col-span-2" />
-            <MomentCard img={momentHeartNight} caption="After sundown glow" className="col-span-2 row-span-2" />
-            <MomentCard img={starfish} caption="Right off the shore" />
-            <MomentCard img={foodBohol} caption="A Filipino table" />
+          <div className="mt-16 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
+            <MomentCard img={momentHeartDay} caption="GUGMA heart landmark by day" />
+            <MomentCard img={momentHeartNight} caption="GUGMA heart at night" />
+            <MomentCard img={momentGroup} caption="Guests at the gate" />
+            <MomentCard img={dining} caption="Beachfront dining" />
+            <MomentCard img={room} caption="Comfortable rooms" />
+            <MomentCard img={starfish} caption="Steps from the shore" />
           </div>
         </div>
       </section>
@@ -374,33 +366,24 @@ function Landing() {
             </div>
           </Reveal>
 
-          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { name: "Chocolate Hills", img: tourChocolateHills, accent: "var(--coastal)", icon: Mountain },
-              { name: "Philippine Tarsier Sanctuary", img: tourTarsier, accent: "var(--ocean)", icon: Squirrel },
-              { name: "Loboc River Cruise", img: tourLoboc, accent: "var(--coastal)", icon: Ship },
-              { name: "Bilar Man-Made Forest", img: tourBilar, accent: "var(--ocean)", icon: Trees },
-              { name: "Baclayon Church", img: tourBaclayon, accent: "var(--coastal)", icon: Church },
-              { name: "Blood Compact Shrine", img: tourBloodCompact, accent: "var(--ocean)", icon: Handshake },
+              { name: "Chocolate Hills", accent: "var(--ocean)", icon: Mountain },
+              { name: "Philippine Tarsier Sanctuary", accent: "var(--ocean)", icon: Squirrel },
+              { name: "Loboc River Cruise", accent: "var(--ocean)", icon: Ship },
+              { name: "Bilar Man-Made Forest", accent: "var(--ocean)", icon: Trees },
+              { name: "Baclayon Church", accent: "var(--ocean)", icon: Church },
+              { name: "Blood Compact Shrine", accent: "var(--ocean)", icon: Handshake },
             ].map((t, i) => (
-              <Reveal key={t.name} delay={i * 80}>
+              <Reveal key={t.name} delay={i * 60}>
                 <article
-                  className="group h-full overflow-hidden rounded-2xl bg-cream-soft shadow-[var(--shadow-soft)] transition duration-500 hover:-translate-y-2 hover:shadow-[var(--shadow-lift)]"
-                  style={{ borderLeft: `4px solid ${t.accent}` }}
+                  className="flex h-full items-center gap-4 rounded-2xl bg-cream-soft p-6"
+                  style={{ borderLeft: `3px solid ${t.accent}` }}
                 >
-                  <div className="relative aspect-[4/3] overflow-hidden">
-                    <img
-                      src={t.img}
-                      alt={t.name}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-teak/50 to-transparent" />
-                  </div>
-                  <div className="flex items-center justify-between px-6 py-5">
-                    <h3 className="text-lg font-extrabold text-teak">{t.name}</h3>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-ocean/10">
                     <t.icon className="h-5 w-5" style={{ color: t.accent }} strokeWidth={2} />
-                  </div>
+                  </span>
+                  <h3 className="text-base font-extrabold text-teak md:text-lg">{t.name}</h3>
                 </article>
               </Reveal>
             ))}
@@ -410,50 +393,25 @@ function Landing() {
 
       {/* ============ 8. ISLAND HOPPING ============ */}
       <section className="px-6 py-28 md:py-40" style={{ backgroundColor: "#c9c5b4" }}>
-        <div className="mx-auto max-w-7xl">
-          <div className="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-20">
-            <Reveal className="lg:col-span-5">
-              <div className="eyebrow text-ocean">On The Water</div>
-              <h2 className="mt-6 text-4xl md:text-6xl">
-                Private Panglao<br />Island Hopping.
-              </h2>
-              <p className="mt-8 max-w-md text-base text-teak/80 md:text-lg">
-                Dolphin Watching · Balicasag Island · Virgin Island — the perfect spot to walk in shallow waters and take stunning photos.
+        <div className="mx-auto max-w-3xl text-center">
+          <Reveal>
+            <div className="eyebrow text-ocean">On The Water</div>
+            <h2 className="mt-6 text-4xl md:text-6xl">
+              Private Panglao<br />Island Hopping.
+            </h2>
+            <p className="mx-auto mt-8 max-w-xl text-base text-teak/80 md:text-lg">
+              Dolphin Watching · Balicasag Island · Virgin Island — the perfect spot to walk in shallow waters and take stunning photos.
+            </p>
+          </Reveal>
+
+          <Reveal delay={120}>
+            <div className="mx-auto mt-10 max-w-xl border-l-2 border-ocean py-2 pl-6 text-left">
+              <div className="eyebrow text-teak">Traveler Tip</div>
+              <p className="mt-3 text-sm leading-relaxed text-teak/85 md:text-base">
+                Book a private boat or car if you need to be back by a specific time. Shared boats travel as one group — everyone waits for the slowest passengers.
               </p>
-
-              <div className="mt-10 rounded-2xl border-l-4 border-ocean bg-rocky/25 p-6 md:p-7">
-                <div className="eyebrow text-teak">💡 Traveler Tip</div>
-                <p className="mt-3 text-sm font-semibold leading-relaxed text-teak md:text-base">
-                  Book a private boat or car if you need to be back by a specific time. Shared boats travel as one group — everyone waits for the slowest passengers.
-                </p>
-              </div>
-            </Reveal>
-
-            <Reveal delay={140} className="lg:col-span-7">
-              <div className="grid grid-cols-2 gap-4 md:gap-6">
-                <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-lift)]">
-                  <img
-                    src={underwaterTurtle}
-                    alt="Sea turtle swimming near Balicasag"
-                    width={1200}
-                    height={900}
-                    loading="lazy"
-                    className="h-[280px] w-full object-cover md:h-[440px]"
-                  />
-                </div>
-                <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-lift)] md:mt-16">
-                  <img
-                    src={starfish}
-                    alt="Starfish in shallow turquoise water"
-                    width={1200}
-                    height={900}
-                    loading="lazy"
-                    className="h-[280px] w-full object-cover md:h-[440px]"
-                  />
-                </div>
-              </div>
-            </Reveal>
-          </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -552,27 +510,15 @@ function Landing() {
   );
 }
 
-function MomentCard({
-  img,
-  caption,
-  className = "",
-}: {
-  img: string;
-  caption: string;
-  className?: string;
-}) {
+function MomentCard({ img, caption }: { img: string; caption: string }) {
   return (
-    <figure className={`group relative overflow-hidden rounded-2xl shadow-[var(--shadow-soft)] ${className}`}>
+    <figure className="overflow-hidden rounded-2xl shadow-[var(--shadow-soft)]">
       <img
         src={img}
         alt={caption}
         loading="lazy"
-        className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+        className="aspect-square h-full w-full object-cover"
       />
-      <div className="absolute inset-0 bg-teak/0 transition duration-500 group-hover:bg-teak/60" />
-      <figcaption className="absolute inset-x-0 bottom-0 translate-y-4 p-5 text-sm font-extrabold uppercase tracking-[0.15em] text-cream opacity-0 transition duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-        {caption}
-      </figcaption>
     </figure>
   );
 }
