@@ -23,7 +23,7 @@ import entrance from "@/assets/entrance.jpg";
 import momentGroup from "@/assets/moment-group.jpg";
 import momentHeartDay from "@/assets/moment-heart-day.jpg";
 import momentHeartNight from "@/assets/moment-heart-night.jpg";
-import momentWelcome from "@/assets/moment-welcome.jpg";
+
 import dining from "@/assets/dining.jpg";
 import room from "@/assets/room.jpg";
 import foodSeafood from "@/assets/food-seafood.jpg";
