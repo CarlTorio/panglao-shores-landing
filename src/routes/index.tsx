@@ -307,7 +307,7 @@ function Landing() {
                 text: "Rooms, breakfast, and beachfront dining credits — the essentials, sorted.",
               },
               {
-                img: foodBohol,
+                img: tourChocolateHills,
                 title: "Bohol Countryside Tour",
                 text: "Chocolate Hills, Loboc, Tarsier sanctuary and heritage stops with a private guide.",
               },
