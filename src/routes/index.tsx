@@ -114,7 +114,7 @@ function Landing() {
           <div className="max-w-xl">
             <Reveal delay={60}>
               <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3.5 py-1.5 backdrop-blur-md">
-                <Star className="h-3.5 w-3.5 text-white" fill="currentColor" strokeWidth={0} />
+                <Star className="h-3.5 w-3.5 text-lagoon" fill="currentColor" strokeWidth={0} />
                 <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-white">
                   Loved by Guests Since Day One
                 </span>
