@@ -19,21 +19,16 @@ import {
   Star,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import heroPanglao from "@/assets/hero-panglao.jpg";
 import heroHeart from "@/assets/hero-heart-landmark.jpg.asset.json";
 import entrance from "@/assets/entrance.jpg";
-import momentGroup from "@/assets/moment-group.jpg";
 import storyGroup from "@/assets/story-group.png.asset.json";
-import momentHeartDay from "@/assets/moment-heart-day.jpg";
 import momentHeartNight from "@/assets/moment-heart-night.jpg";
 
 import dining from "@/assets/dining.jpg";
 import room from "@/assets/room.jpg";
 import foodSeafood from "@/assets/food-seafood.jpg";
 import tourChocolateHills from "@/assets/tour-chocolate-hills.jpg";
-import starfish from "@/assets/starfish.jpg";
 import momentGroupEntrance from "@/assets/moment-group-entrance.png.asset.json";
-import momentBeachPalms from "@/assets/moment-beach-palms.png.asset.json";
 import momentWater from "@/assets/moment-water.png.asset.json";
 import momentBeachWide from "@/assets/moment-beach-wide.png.asset.json";
 import momentYoga from "@/assets/moment-yoga.png.asset.json";
