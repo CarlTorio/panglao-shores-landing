@@ -372,22 +372,22 @@ function Landing() {
               { name: "Economy Room", sub: "Aircon", price: "₱2,000", unit: "per night", pax: "2 pax", breakfast: true },
             ].map((r, i) => (
               <Reveal key={r.name} delay={i * 80}>
-                <div className="group flex h-full flex-col rounded-2xl border-t-4 border-ocean bg-cream p-8 shadow-[var(--shadow-soft)] transition duration-500 hover:-translate-y-2 hover:shadow-[var(--shadow-lift)]">
-                  <h3 className="text-2xl font-extrabold text-teak">{r.name}</h3>
-                  <div className="mt-1 text-xs font-bold uppercase tracking-[0.18em] text-coastal">{r.sub}</div>
-                  <div className="mt-6 flex items-baseline gap-2">
-                    <span className="text-5xl font-extrabold text-terracotta">{r.price}</span>
+                <div className="group flex h-full flex-col rounded-2xl border-t-4 border-ocean bg-cream p-5 md:p-6 shadow-[var(--shadow-soft)] transition duration-500 hover:-translate-y-2 hover:shadow-[var(--shadow-lift)]">
+                  <h3 className="text-[1.35rem] font-extrabold leading-tight text-teak md:text-[1.4rem]">{r.name}</h3>
+                  <div className="mt-1 text-[11px] font-bold uppercase tracking-[0.16em] text-coastal">{r.sub}</div>
+                  <div className="mt-4 flex items-baseline gap-2">
+                    <span className="text-[2.1rem] font-extrabold leading-none text-terracotta md:text-[2.25rem]">{r.price}</span>
                   </div>
-                  <div className="mt-1 text-xs font-semibold uppercase tracking-[0.14em] text-teak/60">{r.unit}</div>
-                  <div className="mt-6 flex items-center justify-between border-t border-rocky/40 pt-5 text-sm">
+                  <div className="mt-0.5 text-[11px] font-semibold uppercase tracking-[0.13em] text-teak/60">{r.unit}</div>
+                  <div className="mt-4 flex items-center justify-between border-t border-rocky/40 pt-4 text-sm">
                     <span className="font-bold text-teak">{r.pax}</span>
                     {r.breakfast ? (
-                      <span className="inline-flex items-center gap-1.5 rounded-full bg-ocean/10 px-3 py-1 text-xs font-bold text-ocean">
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-ocean/10 px-3 py-1 text-[11px] font-bold text-ocean">
                         <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round"/></svg>
                         Free breakfast
                       </span>
                     ) : (
-                      <span className="inline-flex items-center gap-1.5 rounded-full bg-rocky/30 px-3 py-1 text-xs font-bold text-teak/60">
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-rocky/30 px-3 py-1 text-[11px] font-bold text-teak/60">
                         <span className="h-0.5 w-3 bg-teak/50" />
                         No breakfast
                       </span>
