@@ -85,21 +85,20 @@ function Landing() {
       <Navbar />
 
       {/* ============ 1. HERO — SPLIT ============ */}
-      <section className="relative w-full pt-20 md:pt-24">
-        <div className="grid min-h-[calc(100svh-6rem)] grid-cols-1 lg:grid-cols-2">
-          {/* LEFT — dark gradient panel */}
-          <div
-            className="relative flex items-center px-6 py-16 md:px-14 md:py-20 lg:py-24"
-            style={{
-              background:
-                "linear-gradient(155deg, #4A3427 0%, #3f4a48 55%, #5D8B89 100%)",
-            }}
-          >
+      <section
+        className="relative w-full overflow-hidden"
+        style={{
+          minHeight: "100vh",
+          background:
+            "linear-gradient(135deg, #4A3427 0%, #3f4a48 50%, #5D8B89 100%)",
+        }}
+      >
+        <div className="grid min-h-screen grid-cols-1 lg:grid-cols-[1.05fr_1fr]">
+          {/* LEFT — text on gradient */}
+          <div className="relative flex items-center px-6 pt-28 pb-16 md:px-14 md:pt-32 md:pb-20 lg:pt-36 lg:pb-24">
             <div className="max-w-xl">
               <Reveal delay={60}>
-                <div
-                  className="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3.5 py-1.5 backdrop-blur-md"
-                >
+                <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/15 px-3.5 py-1.5 backdrop-blur-md">
                   <Star className="h-3.5 w-3.5 text-white" fill="currentColor" strokeWidth={0} />
                   <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-white">
                     Loved by Guests Since Day One
@@ -151,15 +150,24 @@ function Landing() {
             </div>
           </div>
 
-          {/* RIGHT — framed photograph */}
-          <div className="relative flex items-center justify-center bg-cream p-6 md:p-8">
-            <div className="relative w-full max-w-2xl overflow-hidden rounded-[20px] shadow-[var(--shadow-lift)]">
+          {/* RIGHT — framed photograph over the same gradient */}
+          <div className="relative flex items-center justify-center px-4 pt-4 pb-8 md:px-6 md:pt-6 md:pb-10 lg:pt-24 lg:pr-6 lg:pb-24 lg:pl-0">
+            {/* Feathered blend from left gradient into image area */}
+            <div
+              aria-hidden
+              className="pointer-events-none absolute inset-y-0 -left-24 hidden w-48 lg:block"
+              style={{
+                background:
+                  "linear-gradient(90deg, rgba(74,52,39,0.55) 0%, rgba(74,52,39,0) 100%)",
+              }}
+            />
+            <div className="relative w-full overflow-hidden rounded-[20px] shadow-[0_40px_90px_-30px_rgba(0,0,0,0.6)] ring-1 ring-white/10">
               <img
                 src={heroHeart.url}
                 alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
                 width={1536}
                 height={1024}
-                className="h-[52svh] w-full object-cover object-center md:h-[62svh] lg:h-[calc(100svh-10rem)]"
+                className="h-[58svh] w-full object-cover object-center md:h-[68svh] lg:h-[calc(100vh-8rem)]"
               />
             </div>
           </div>
