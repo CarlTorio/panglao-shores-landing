@@ -23,6 +23,7 @@ import heroPanglao from "@/assets/hero-panglao.jpg";
 import heroHeart from "@/assets/hero-heart-landmark.jpg.asset.json";
 import entrance from "@/assets/entrance.jpg";
 import momentGroup from "@/assets/moment-group.jpg";
+import storyGroup from "@/assets/story-group.png.asset.json";
 import momentHeartDay from "@/assets/moment-heart-day.jpg";
 import momentHeartNight from "@/assets/moment-heart-night.jpg";
 
