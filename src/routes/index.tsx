@@ -19,21 +19,21 @@ import {
   Star,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
-import heroHeart from "@/assets/hero-heart-landmark.jpg.asset.json";
+import heroHeart from "@/assets/hero-heart-landmark.jpg";
 import entrance from "@/assets/entrance.jpg";
-import storyGroup from "@/assets/story-group.png.asset.json";
+import storyGroup from "@/assets/story-group.png";
 import momentHeartNight from "@/assets/moment-heart-night.jpg";
 
 import dining from "@/assets/dining.jpg";
 import room from "@/assets/room.jpg";
 import foodSeafood from "@/assets/food-seafood.jpg";
 import tourChocolateHills from "@/assets/tour-chocolate-hills.jpg";
-import momentGroupEntrance from "@/assets/moment-group-entrance.png.asset.json";
-import momentWater from "@/assets/moment-water.png.asset.json";
-import momentBeachWide from "@/assets/moment-beach-wide.png.asset.json";
-import momentYoga from "@/assets/moment-yoga.png.asset.json";
-import momentDining from "@/assets/moment-dining.png.asset.json";
-import momentTurtle from "@/assets/moment-turtle.png.asset.json";
+import momentGroupEntrance from "@/assets/moment-group-entrance.png";
+import momentWater from "@/assets/moment-water.png";
+import momentBeachWide from "@/assets/moment-beach-wide.png";
+import momentYoga from "@/assets/moment-yoga.png";
+import momentDining from "@/assets/moment-dining.png";
+import momentTurtle from "@/assets/moment-turtle.png";
 
 const FB_URL = "https://www.facebook.com/tes.tutogalo";
 
@@ -41,11 +41,11 @@ export const Route = createFileRoute("/")({
   component: Landing,
   head: () => ({
     links: [
-      { rel: "preload", as: "image", href: heroHeart.url, fetchpriority: "high" },
+      { rel: "preload", as: "image", href: heroHeart, fetchpriority: "high" },
     ],
     meta: [
-      { property: "og:image", content: heroHeart.url },
-      { name: "twitter:image", content: heroHeart.url },
+      { property: "og:image", content: heroHeart },
+      { name: "twitter:image", content: heroHeart },
     ],
   }),
 });
@@ -93,7 +93,7 @@ function Landing() {
       {/* ============ 1. HERO — FULL-BLEED ============ */}
       <section className="relative w-full overflow-hidden" style={{ minHeight: "100vh" }}>
         <img
-          src={heroHeart.url}
+          src={heroHeart}
           alt="GUGMA heart-shaped bamboo landmark framing Panglao's turquoise ocean and traditional boats"
           width={1536}
           height={1024}
@@ -273,7 +273,7 @@ function Landing() {
           <Reveal delay={120} className="order-1 lg:order-2 lg:col-span-6">
             <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-lift)]">
               <img
-                src={storyGroup.url}
+                src={storyGroup}
                 alt="Guests and friends gathered at Onboard Panglao"
                 width={1200}
                 height={900}
@@ -447,12 +447,12 @@ function Landing() {
           </Reveal>
 
           <div className="mt-16 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
-            <MomentCard img={momentYoga.url} caption="Yoga by the sea" />
-            <MomentCard img={momentDining.url} caption="Shared meals by the shore" />
-            <MomentCard img={momentGroupEntrance.url} caption="Guests at the resort" />
-            <MomentCard img={momentBeachWide.url} caption="Beachfront view" />
-            <MomentCard img={momentTurtle.url} caption="Underwater encounters" />
-            <MomentCard img={momentWater.url} caption="Turquoise waters" />
+            <MomentCard img={momentYoga} caption="Yoga by the sea" />
+            <MomentCard img={momentDining} caption="Shared meals by the shore" />
+            <MomentCard img={momentGroupEntrance} caption="Guests at the resort" />
+            <MomentCard img={momentBeachWide} caption="Beachfront view" />
+            <MomentCard img={momentTurtle} caption="Underwater encounters" />
+            <MomentCard img={momentWater} caption="Turquoise waters" />
           </div>
         </div>
       </section>
